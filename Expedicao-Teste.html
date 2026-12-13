@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR" data-mode="demo">
+<html class="fallback" lang="pt-BR" data-mode="demo">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -233,6 +233,26 @@ em{font-style:normal;color:var(--gold);margin:0 7rem}
 .room-return{bottom:13rem}
 #stage[data-page=custom] .room-return{right:15rem;bottom:15rem}
 
+/* Placas de expedição com pontas de latão gravado */
+.homeOpt{width:456rem;gap:22rem;padding:0 48rem 0 43rem;font-size:50rem}
+.homeOpt span{display:block;min-width:0;flex:1;text-align:left;line-height:1.12}
+.homeOpt:before{clip-path:none;box-shadow:none;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20456%2099%22%20preserveAspectRatio%3D%22none%22%3E%3Cdefs%3E%0A%3ClinearGradient%20id%3D%22g%22%20x2%3D%220.23%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2371441b%22%2F%3E%3Cstop%20offset%3D%22.23%22%20stop-color%3D%22%23ffe2a1%22%2F%3E%3Cstop%20offset%3D%22.46%22%20stop-color%3D%22%23a86a21%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%23e5ac59%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23643713%22%2F%3E%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22b%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2318140f%22%2F%3E%3Cstop%20offset%3D%22.44%22%20stop-color%3D%22%23302a23%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23100f0d%22%2F%3E%3C%2FlinearGradient%3E%0A%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20baseFrequency%3D%22.35%22%20numOctaves%3D%223%22%2F%3E%3CfeColorMatrix%20type%3D%22saturate%22%20values%3D%220%22%2F%3E%3C%2Ffilter%3E%0A%3Cg%20id%3D%22tip%22%20stroke%3D%22url%28%23g%29%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M102%207H36Q34%2021%2019%2021L6%2049.5%2019%2078Q34%2078%2036%2092H102%22%2F%3E%3Cpath%20d%3D%22M10%2049.5%2024%2026Q36%2024%2040%2011H62M10%2049.5%2024%2073Q36%2075%2040%2088H62%22%2F%3E%3Cpath%20fill%3D%22url%28%23g%29%22%20d%3D%22M14%2049.5%2025%2034%2033%2049.5%2025%2065Z%22%2F%3E%3Cpath%20fill%3D%22%2343270f%22%20d%3D%22M19%2049.5%2025%2042%2029%2049.5%2025%2057Z%22%2F%3E%3Ccircle%20cx%3D%2225%22%20cy%3D%2249.5%22%20r%3D%222%22%20fill%3D%22%23ffe999%22%2F%3E%3Cpath%20d%3D%22M46%2012l5%203%2032-3M46%2087l5-3%2032%203%22%2F%3E%3C%2Fg%3E%3C%2Fdefs%3E%0A%3Cpath%20d%3D%22M31%202H425Q428%2016%20440%2016L454%2049.5%20440%2083Q428%2083%20425%2097H31Q28%2083%2016%2083L2%2049.5%2016%2016Q28%2016%2031%202Z%22%20fill%3D%22url%28%23b%29%22%20stroke%3D%22url%28%23g%29%22%20stroke-width%3D%222.6%22%2F%3E%0A%3Cpath%20d%3D%22M36%208H420V91H36Z%22%20filter%3D%22url%28%23n%29%22%20opacity%3D%22.12%22%2F%3E%0A%3Cuse%20href%3D%22%23tip%22%2F%3E%3Cuse%20href%3D%22%23tip%22%20transform%3D%22translate%28456%200%29%20scale%28-1%201%29%22%2F%3E%0A%3Cpath%20d%3D%22M102%207H354M102%2092H354M99%2021V78%22%20stroke%3D%22url%28%23g%29%22%20opacity%3D%22.65%22%2F%3E%0A%3C%2Fsvg%3E") center/100% 100%;opacity:1}
+.homeList:has(.homeOpt:not(.default):is(:hover,:focus-visible)) .default:before{opacity:1}
+.homeList .rose{margin-left:129rem}
+.settingsTitle{position:absolute;top:23rem;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:15rem;font-size:58rem;letter-spacing:3rem;text-shadow:0 4rem 8rem #000}
+.settingsTitle .rose{width:136rem;height:101rem}
+.settingsTitle:after{content:"";width:136rem;height:2rem;background:linear-gradient(90deg,#b78237,#ffe1a6,transparent)}
+.settingsTitle+.prefs{top:132rem}
+@supports(font-size-adjust:1){.homeOpt span{font-size-adjust:none}}
+:root.fallback button,:root.fallback .setting,:root.fallback .campLabel,:root.fallback .progress,:root.fallback h2,:root.fallback .selection span{font-family:Arial,sans-serif;font-weight:600;font-size:24rem;letter-spacing:0}
+:root.fallback .homeOpt{font-size:34rem}
+:root.fallback .homeOpt.default{font-size:44rem}
+:root.fallback .caption{font-size:25rem;white-space:normal;line-height:1.08}
+:root.fallback .skillGrid button,:root.fallback .friend .chip,:root.fallback .campFoot button{font-size:20rem}
+:root.fallback .tabs button{font-size:26rem}
+:root.fallback .homeOpt .ico{height:43rem}
+:root.fallback .setting>div{font-size:23rem}
+:root.fallback .wide{font-size:27rem}
 body{background:#17140f}
 #scenery{position:fixed;inset:0;overflow:hidden;pointer-events:none}
 #scenery img{animation:land .22s ease-out}
@@ -383,7 +403,7 @@ function movement(){
  document.documentElement.classList.toggle('reduce',!!draft[3][3]||matchMedia('(prefers-reduced-motion: reduce)').matches);
 }
 function drawHeader(){
- header.innerHTML=page==='home'?'':`<nav class="bezel">${btn('home',compass(),'brand','Menu principal')}${Object.keys(nav).map(k=>btn('nav:'+k,nav[k],`paint ${page===k?'gold':''}`,'',`aria-pressed="${page===k}"`)).join('')}${btn('nav:profile',avatar()+'<i></i>','me','Ver perfil')}</nav>`;
+ header.innerHTML=page==='home'||(page==='settings'&&backPage==='home')?'':`<nav class="bezel">${btn('home',compass(),'brand','Menu principal')}${Object.keys(nav).map(k=>btn('nav:'+k,nav[k],`paint ${page===k?'gold':''}`,'',`aria-pressed="${page===k}"`)).join('')}${btn('nav:profile',avatar()+'<i></i>','me','Ver perfil')}</nav>`;
 }
 function go(next,sub){
  if(page===next&&sub===undefined)return;
@@ -404,7 +424,7 @@ function render(enter=false){
  if(room&&page!=='play')screenEl.querySelector('.view').insertAdjacentHTML('beforeend',btn('nav:play',`Sala · ${room.count}/${room.max}`,'room-return bezel'));
 }
 function home(){
- return `<div class="homeList">${compass()}${[['nav:play','play','Jogar'],['nav:custom','team','Personagens'],['nav:settings','settings','Configurações'],['quit','exit','Sair']].map(([c,i,l],n)=>btn(c,ico(i)+l,`homeOpt paint ${n===0?'default':''}`)).join('')}</div>`+btn('nav:profile',avatar()+`<span>${esc(state.name)}</span>`+ico('down'),'badge bezel');
+ return `<div class="homeList">${compass()}${[['nav:play','play','Jogar'],['nav:custom','team','Personagens'],['nav:settings','settings','Configurações'],['quit','exit','Sair']].map(([c,i,l],n)=>btn(c,ico(i)+`<span>${l}</span>`,`homeOpt paint ${n===0?'default':''}`)).join('')}</div>`+btn('nav:profile',avatar()+`<span>${esc(state.name)}</span>`+ico('down'),'badge bezel');
 }
 function play(){
  return `<div class="cards">${[['create','plus','Criar sala'],['join','enter','Entrar em uma sala'],['find','search','Achar partida']].map(([c,i,l],n)=>btn(c,`<span class="poster">${asset('room'+n)}</span><span class="caption">${ico(i)}${l}</span>`,`roomCard ${n===2?'default':''}`)).join('')}</div>
@@ -443,7 +463,7 @@ function option(row){
  return `<div class="setting">${ico(ic)}${l}<div>${Array.isArray(list)?`${btn(`option:${row}:-1`,ico('left'),'arrow','Anterior · '+l,list.length<2?'disabled':'')}<span>${esc(list[v])}</span>${btn(`option:${row}:1`,ico('right'),'arrow','Próximo · '+l,list.length<2?'disabled':'')}`:`<input aria-label="${l}" type="range" min="0" max="${list}" value="${v}" data-range="${row}" style="--v:${v}%"><output>${v}%</output>`}</div></div>`;
 }
 function settings(){
- return `<div class="prefs panel bezel">${bar(tab,['Vídeo','Áudio','Controles','Jogabilidade'],'tab')}
+ return `${backPage==="home"?'<div class="settingsTitle">'+compass()+'Configurações</div>':""}<div class="prefs panel bezel">${bar(tab,['Vídeo','Áudio','Controles','Jogabilidade'],'tab')}
  <div class="rows">${controls[tab].map((_,i)=>option(i)).join('')}</div>
  <div class="actions">${backButton()}${btn('reset',ico('reset')+'Restaurar padrões','chip')}${btn('apply',ico('check')+'Aplicar','paint gold wide')}</div></div>`;
 }
@@ -680,6 +700,9 @@ for(const url of Object.values(art)){const img=new Image();img.src=url}
 render(true);
 emit('uiReady',{page,version:1});
 
+document.fonts?.load('32px Bebas').then(fonts=>{
+ if(fonts.length)document.documentElement.classList.remove('fallback');
+}).catch(()=>{});
 </script>
 </body></html>
 
